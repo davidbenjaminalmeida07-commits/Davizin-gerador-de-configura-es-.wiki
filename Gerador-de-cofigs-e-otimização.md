@@ -1,0 +1,1 @@
+Esse gerador está em teste e não está 100% mais futuramente ele estará obrigado á você que testou 
